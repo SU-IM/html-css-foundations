@@ -1,0 +1,7 @@
+/* CSS is the visual presentation of the HTML */
+/* Rule: Selector { Declaration 1 - many } */
+
+h1 /* Selector */ { /* Oprening brace */
+    color: orange; /* Property : Value ; */
+    font-size: 2rem; /* Property : Value ; */
+} /* Closing brace */

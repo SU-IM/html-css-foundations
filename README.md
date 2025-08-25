@@ -6,8 +6,8 @@ July-November 2025 (13 Weeks) (On Going)
 
 ## 📚 Weekly Breakdown
 
-### Week 1 – 
-
+### Week 1 – HTML syntax, page structure & CSS syntax
+[Week 1 Notes](Week%201/Week_1_Notes.txt)
 ### Week 2 – 
 
 ### Week 3 – 

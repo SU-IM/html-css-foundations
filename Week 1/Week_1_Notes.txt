@@ -1,0 +1,25 @@
+1. HTML
+
+HTML (Hyper Text Markup Language) describes the structure of a Web page,
+consisting of a series of elements. HTML elements tell the browser how to display the content.
+
+<tag>...content...</tag> = element
+Tags are usually in pairs and then become ‘elements’,
+there are exceptions, e.g. <img> doesn’t have a closing tag
+
+Headers: <h1>...<h6>
+Paragraphs: <p>
+List: unordered <ul>, ordered <ol>
+Anchor: <a> e.g. <a href="DOMAIN">
+Imgage: <img>
+Linking: <link>
+
+2. CSS
+
+CSS is the visual presentation of the HTML.
+Rule: Selector { Declaration 1 - many }
+
+3. Conclusion
+
+Separation of content and structure (HTML) and presentation (CSS)
+HTML is structure of the document, CSS is how it’s presented
